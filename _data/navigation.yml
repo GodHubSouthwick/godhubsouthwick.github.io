@@ -1,5 +1,5 @@
 - name: home
-  link: /
+  link: /home
 - name: christmas
   link: /christmas
   type: festive
